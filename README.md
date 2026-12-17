@@ -241,7 +241,7 @@
             </div>
             <div class="card">
                 <h3>2.</h3>
-                <p>Whenever control structures are used in Python—like loops (for, while), conditionals (if, elif, else), or functions (def)—the colon tells Python that the introductory statement is complete, and the actions inside that structure are about to follow. Variables are written in { }. Range of any variable is written in ( ) . Elements in [] creates Lists
+                <p>Whenever control structures are used in Python—like loops (for, while), conditionals (if, elif, else), or functions (def)—the colon tells Python that the introductory statement is complete, and the actions inside that structure are about to follow. Variables are written in { }. ( ) is used for function calls (like print(...) or range(...)) and tuples (like (x, y)), while range(start, stop) specifically creates a sequence of numbers. Elements in [] creates Lists
                 <img src="Screenshot 2026-06-08 113616.png" alt="Data Visualization" class="box-image">
                 <img src="Screenshot 2026-06-08 113643.png" alt="Data Visualization" class="box-image">
                  </p>
@@ -254,7 +254,7 @@
             <div class="card">
                 <h3>4.Keys</h3>
                 <p>Enter is pressed to go to next line<br>
-                Enter+ Shift is pressed to execute the commands.</p>
+                Shift + Enter is pressed to execute the commands and select the next one.</p>
         </div>
     </section>
     <footer>
